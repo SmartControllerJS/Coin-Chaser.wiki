@@ -19,5 +19,9 @@
 
 ## Week 8 - No meeting
 
-## Week 9 -
-* 
+## Week 9 -19 Nov 2021
+* Updated Jonathan, Emma, Finn, and Fraser on status of game (JavaScript working, Jint, GitHub pages)
+* Was asked to try backup the game so that I do not lose my work again
+* Was asked to now prioritise using the SmartController package with the game to see how it works
+** Might have to enable communications somehow (multiplayer communications ) that the package requires, can contact Finn if stuck on this
+* Emma updated the SmartController library to make it easier to use by just needing imports for the controllers
