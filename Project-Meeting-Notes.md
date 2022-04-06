@@ -30,8 +30,48 @@
   * Might have to enable communications somehow (multiplayer communications ) that the package requires, can contact Finn if stuck on this
 * Emma updated the SmartController library to make it easier to use by just needing imports for the controllers
 
-## Week 10 - 
+## Week 10 - 26 Nov 2021
+* Updated Jonathan, Emma, Finn, and Fraser on status of game (Two methods of iplementing multiplayer on Unity)
+* Asked to continue research on Multiplayer functionality using JS
 
-## Week 11 - 
+## Week 11 - No Meeting
 
-## Week 12 - 
+## Week 12 - 10 Dec 2021
+* Discussed expected state for before 14 Jan 2022, supervisor was okay with the current plan
+
+## Winter Break
+
+## Week 17 - 14 Jan 2022
+* Discussed movement issue and progress with possible solution to issue
+* Supervisor suggested the issue might be due to the processData function looping faster than the Unity functions
+
+## Week 18 - 21 Jan 2022
+* Discussed possible game prototype by next week now that movement issue was fixed.
+* Supervisor was happy with the current plan
+
+## Week 19 - 28 Jan 2022
+* Discussed eduroam issue (not connecting with PeerJS), and next goals. 
+* eduroam issue is ignorable for now, nothing we can do
+
+## Week 20 - 4 February 2022
+* Discussed and decided the WebRTC issue was probaly due to an extension I had on Firefox, so no need to worry about it.
+
+## Week 21 - 11 February 2022
+* Project peer suggested replacing the processData function with a simplePeer function used in the package to solve Jump issue where function was unintentionally being called multiple times.
+
+## Week 22 - 18 February 2022
+* Discussed issues with the QR Code generation using the smartController package
+* Peer sent an updated link for the smartController package to fix the issue I was having. Next task is multiplayer.
+
+## Week 23 - 25 February 2022
+* Discussed game progress and possible evaluation methods 
+* Supervisor suggested showing people the game once it's made to evaluate how it would be used without guidance.
+
+## Week 24 - 4 March 2022
+* Discussed game state and intention to complete the game by next week
+* Supervisor approved of trying to get game finished for next week to move to evaluation.
+
+## Week 25 - 11 March 2022
+* Showed game updates, asked about plan for evaluation, and discussed tasks for next week to add coin movement and make evaluation form.
+
+## Week 26 - No Meeting
